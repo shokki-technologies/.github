@@ -1,4 +1,4 @@
-# The Shokki Project
+# Shokki Engineering
 
 <p align="center">
   <img src="https://github.com/user-attachments/assets/c4403281-c624-4a73-9c96-61e620e0094f" alt="The Shokki Project Logo" width="300"/>

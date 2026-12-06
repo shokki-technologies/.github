@@ -6,9 +6,9 @@
   </picture>
 </p>
 
-# Shokki
+# Shokki Technologies
 
-Shokki takes the systems an organisation already runs and weaves them into one model, so people, software and AI agents can all work from the same picture.
+Shokki Technologies takes the systems an organisation already runs and weaves them into one model, so people, software and AI agents can all work from the same picture.
 
 Everything runs on your own machines. The AI agents are customised for each deployment and use models that run locally, so your data stays where it is.
 
